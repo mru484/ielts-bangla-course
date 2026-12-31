@@ -1,0 +1,1059 @@
+[
+  {
+    "id": 1,
+    "level": "basic",
+    "levelLabel": "বেসিক",
+    "module": "পরিচিতি",
+    "duration": "২০ মিনিট",
+    "title": "আইইএলটিএস পরিচিতি ও লক্ষ্য নির্ধারণ",
+    "summary": "IELTS কী, Academic ও General Training-এর পার্থক্য, ৪টি মডিউল ও ব্যান্ড স্কোরিং কীভাবে কাজ করে তা একদম সহজ ভাষায় জানুন।",
+    "points": [
+      {
+        "heading": "IELTS কী?",
+        "text": "IELTS (International English Language Testing System) হলো ইংরেজি দক্ষতা যাচাইয়ের আন্তর্জাতিক পরীক্ষা। এতে পাস বা ফেল নেই—আপনাকে ০ থেকে ৯ এর মধ্যে একটি Band Score দেওয়া হয়।"
+      },
+      {
+        "heading": "Academic বনাম General Training",
+        "text": "বিদেশে বিশ্ববিদ্যালয়/উচ্চশিক্ষার জন্য পড়তে চাইলে IELTS Academic দেবেন। আর চাকরি, প্রশিক্ষণ বা কানাডা/অস্ট্রেলিয়া/যুক্তরাজ্যে অভিবাসনের (Immigration) জন্য সাধারণত General Training লাগে।"
+      },
+      {
+        "heading": "৪টি মডিউল একনজরে",
+        "text": "Listening (প্রায় ৩০ মিনিট, ৪০ প্রশ্ন), Reading (৬০ মিনিট, ৪০ প্রশ্ন), Writing (৬০ মিনিট, ২টি টাস্ক), এবং Speaking (১১–১৪ মিনিট, ৩টি অংশ)। Listening ও Speaking সবার জন্য একই, কিন্তু Reading ও Writing Academic ও General-এ আলাদা হয়।"
+      },
+      {
+        "heading": "ব্যান্ড স্কোর কীভাবে হিসাব হয়?",
+        "text": "৪টি মডিউলের গড় করে সামগ্রিক স্কোর বের করা হয়। গড় .২৫ হলে .৫ এবং .৭৫ হলে পরের পূর্ণ সংখ্যায় রাউন্ড হয় (যেমন ৬.২৫ → ৬.৫ এবং ৬.৭৫ → ৭.০)।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "My goal is to achieve an overall band score of 7.0 in IELTS Academic.",
+        "bn": "আমার লক্ষ্য হলো আইইএলটিএস একাডেমিকে সামগ্রিক ৭.০ ব্যান্ড অর্জন করা।"
+      },
+      {
+        "en": "There is no pass or fail in the IELTS examination.",
+        "bn": "আইইএলটিএস পরীক্ষায় কোনো পাস বা ফেল নেই।"
+      },
+      {
+        "en": "I practice listening, reading, writing, and speaking every single day.",
+        "bn": "আমি প্রতিদিন শোনা, পড়া, লেখা ও বলা অনুশীলন করি।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "বিদেশে বিশ্ববিদ্যালয়ে উচ্চশিক্ষার জন্য কোন IELTS পরীক্ষা দেওয়া হয়?",
+        "options": [
+          "IELTS General Training",
+          "IELTS Academic",
+          "যেকোনো একটি",
+          "শুধু Speaking পরীক্ষা"
+        ],
+        "answer": 1,
+        "explain": "উচ্চশিক্ষা ও বিশ্ববিদ্যালয়ে ভর্তির জন্য IELTS Academic পরীক্ষা লাগে।"
+      },
+      {
+        "q": "৪টি মডিউলের গড় স্কোর ৬.২৫ হলে আপনার Overall Band কত হবে?",
+        "options": [
+          "6.0",
+          "6.25",
+          "6.5",
+          "7.0"
+        ],
+        "answer": 2,
+        "explain": "IELTS-এর নিয়ম অনুযায়ী গড় স্কোর .25 হলে তা উপরে উঠে .5 হয়।"
+      },
+      {
+        "q": "Reading পরীক্ষায় মোট কত মিনিট সময় দেওয়া হয়?",
+        "options": [
+          "৩০ মিনিট",
+          "৪৫ মিনিট",
+          "৬০ মিনিট",
+          "৯০ মিনিট"
+        ],
+        "answer": 2,
+        "explain": "Reading মডিউলে ৪০টি প্রশ্নের জন্য মোট ৬০ মিনিট সময় থাকে এবং অতিরিক্ত সময় দেওয়া হয় না।"
+      }
+    ],
+    "task": "নিচের নোটবক্সে ৩টি তথ্য লিখুন: (১) আপনার লক্ষ্য Academic নাকি General? (২) আপনার টার্গেট ব্যান্ড স্কোর কত? (৩) প্রতিদিন কখন আপনি ৩০–৪৫ মিনিট IELTS পড়তে পারবেন?"
+  },
+  {
+    "id": 2,
+    "level": "basic",
+    "levelLabel": "বেসিক",
+    "module": "গ্রামার",
+    "duration": "২৫ মিনিট",
+    "title": "প্রয়োজনীয় গ্রামার ও বাক্য গঠন",
+    "summary": "IELTS Writing ও Speaking-এ ভুল কমানোর জন্য Tense, Subject-Verb Agreement ও Simple-Compound-Complex বাক্যের সহজ নিয়ম।",
+    "points": [
+      {
+        "heading": "সবচেয়ে বেশি ব্যবহৃত ৩টি Tense",
+        "text": "Present Simple (সাধারণ সত্য/অভ্যাস), Past Simple (অতীতের অভিজ্ঞতা বা Cue Card-এর গল্প), এবং Future/Present Perfect (পরিকল্পনা ও পরিবর্তন বোঝাতে)।"
+      },
+      {
+        "heading": "Subject-Verb Agreement (একবচন/বহুবচন)",
+        "text": "Subject একবচন হলে verb-এর সাথে s/es বসে (যেমন: She works)। আর বহুবচন হলে মূল রূপ থাকে (যেমন: They work)। এটি Speaking ও Writing-এর সবচেয়ে সাধারণ ভুল।"
+      },
+      {
+        "heading": "বাক্যের ৩টি ধরন (ভালো ব্যান্ডের চাবিকাঠি)",
+        "text": "Simple (১টি কাজ), Compound (and/but/so দিয়ে ২টি পূর্ণ বাক্য জোড়া), এবং Complex (because, although, when, which দিয়ে বাক্য জোড়া)। ব্যান্ড ৬.৫+ পেতে এই ৩টি মিশিয়ে লিখতে হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Simple: I study English every morning.",
+        "bn": "আমি প্রতিদিন সকালে ইংরেজি পড়ি।"
+      },
+      {
+        "en": "Compound: I study English every morning, and I practice speaking in the evening.",
+        "bn": "আমি প্রতিদিন সকালে ইংরেজি পড়ি এবং সন্ধ্যায় স্পিকিং অনুশীলন করি।"
+      },
+      {
+        "en": "Complex: Although English feels difficult at first, daily practice makes it much easier.",
+        "bn": "যদিও শুরুতে ইংরেজি কঠিন মনে হয়, প্রতিদিনের অনুশীলন এটিকে অনেক সহজ করে তোলে।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "কোন বাক্যটি গ্রামাটিক্যালি সঠিক?",
+        "options": [
+          "He go to college every day.",
+          "He goes to college every day.",
+          "He going to college every day.",
+          "He gone to college every day."
+        ],
+        "answer": 1,
+        "explain": "Present Simple Tense-এ Subject (He) একবচন হলে verb-এর সাথে es/s যোগ হয়।"
+      },
+      {
+        "q": "“because” বা “although” দিয়ে যুক্ত বাক্যকে কী বলে?",
+        "options": [
+          "Simple sentence",
+          "Compound sentence",
+          "Complex sentence",
+          "Fragment"
+        ],
+        "answer": 2,
+        "explain": "Subordinating conjunction (because, although, when, if) দিয়ে গঠিত বাক্য হলো Complex sentence।"
+      }
+    ],
+    "task": "নিজের সম্পর্কে ৩টি বাক্য লিখুন—একটি Simple, একটি Compound (and/but দিয়ে), এবং একটি Complex (because বা although দিয়ে)।"
+  },
+  {
+    "id": 3,
+    "level": "basic",
+    "levelLabel": "বেসিক",
+    "module": "Listening",
+    "duration": "২৫ মিনিট",
+    "title": "লিসেনিং বেসিক: অডিও ও ফর্ম পূরণ",
+    "summary": "IELTS Listening-এর ৪টি অংশ চেনা, Part 1-এ নাম, ফোন নম্বর, তারিখ ও ঠিকানা নির্ভুলভাবে লেখার সহজ কৌশল।",
+    "points": [
+      {
+        "heading": "অডিও মাত্র একবারই শোনানো হয়",
+        "text": "তাই অডিও শুরু হওয়ার আগে যে ২০–৩০ সেকেন্ড সময় পাওয়া যায়, তখন প্রশ্নগুলো দ্রুত পড়ে নেওয়া সবচেয়ে গুরুত্বপূর্ণ।"
+      },
+      {
+        "heading": "শব্দসীমা (Word Limit) মানা জরুরি",
+        "text": "প্রশ্নে যদি লেখা থাকে \"NO MORE THAN TWO WORDS AND/OR A NUMBER\", তাহলে ৩টি শব্দ লিখলে উত্তর সঠিক হলেও শূন্য পাবেন।"
+      },
+      {
+        "heading": "বানান ও বড়/ছোট হাতের অক্ষর",
+        "text": "ভুল বানান হলে কোনো নম্বর পাবেন না। নামের প্রথম অক্ষর (বা চাইলে সব উত্তরই CAPITAL LETTER-এ) লিখলে হাতের লেখা পরিষ্কার থাকে ও ভুল কমে।"
+      },
+      {
+        "heading": "ইংরেজি অক্ষর ও সংখ্যার উচ্চারণ",
+        "text": "ব্রিটিশ উচ্চারণে 0-কে প্রায়ই \"oh\" বা \"zero\" বলে এবং একই অক্ষর পরপর থাকলে \"double\" বলে (যেমন: double L = LL)।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "My surname is spelled R-A-H-M-A-N.",
+        "bn": "আমার পদবির বানান হলো R-A-H-M-A-N।"
+      },
+      {
+        "en": "The appointment is on the fifteenth of March at half past ten.",
+        "bn": "অ্যাপয়েন্টমেন্টটি ১৫ই মার্চ সকাল ১০:৩০ মিনিটে।"
+      },
+      {
+        "en": "Please write no more than one word for each answer.",
+        "bn": "অনুগ্রহ করে প্রতিটি উত্তরের জন্য এক শব্দের বেশি লিখবেন না।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "IELTS Listening পরীক্ষায় একই অডিও কয়বার বাজানো হয়?",
+        "options": [
+          "১ বার",
+          "২ বার",
+          "৩ বার",
+          "ইচ্ছামতো"
+        ],
+        "answer": 0,
+        "explain": "মূল পরীক্ষায় প্রতিটি অডিও মাত্র একবারই বাজানো হয়।"
+      },
+      {
+        "q": "প্রশ্নে লেখা \"ONE WORD ONLY\"—তাহলে কোন উত্তরটি গ্রহণযোগ্য?",
+        "options": [
+          "a red car",
+          "red car",
+          "car",
+          "two cars"
+        ],
+        "answer": 2,
+        "explain": "শুধুমাত্র একটি শব্দ (“car”) লিখলেই শর্ত পূরণ হবে।"
+      }
+    ],
+    "task": "একটি খাতায় আপনার নিজের নাম, ঠিকানা, জন্মতারিখ ও ফোন নম্বর ইংরেজিতে জোরে জোরে বানান করে বলুন (যেমন A-B-C, double zero)।"
+  },
+  {
+    "id": 4,
+    "level": "basic",
+    "levelLabel": "বেসিক",
+    "module": "Reading",
+    "duration": "২৫ মিনিট",
+    "title": "রিডিং বেসিক: Skimming ও Scanning",
+    "summary": "পুরো প্যাসেজ প্রতিটি শব্দ ধরে না পড়ে দ্রুত মূল আইডিয়া এবং নির্দিষ্ট উত্তর খুঁজে বের করার ২টি জাদুকরী কৌশল।",
+    "points": [
+      {
+        "heading": "Skimming কী? (মূল ভাব ধরা)",
+        "text": "কোনো প্যাসেজের শিরোনাম, প্রথম ও শেষ লাইন দ্রুত চোখ বুলিয়ে “এই লেখাটা কী নিয়ে” তা ১–২ মিনিটে বুঝে নেওয়াই Skimming।"
+      },
+      {
+        "heading": "Scanning কী? (নির্দিষ্ট তথ্য খোঁজা)",
+        "text": "পুরো প্যাসেজ না পড়ে কেবল একটি নির্দিষ্ট নাম, সাল, সংখ্যা বা কীওয়ার্ড (Keyword) চোখ দিয়ে খুঁজে বের করাকে Scanning বলে।"
+      },
+      {
+        "heading": "অজানা শব্দে আটকে যাবেন না",
+        "text": "একটা কঠিন ইংরেজি শব্দের অর্থ না জানলেও ঘাবড়াবেন না। তার আগের ও পরের লাইন পড়ে অর্থের ধারণা (Context Clue) নিন।"
+      },
+      {
+        "heading": "প্রশ্ন আগে নাকি প্যাসেজ আগে?",
+        "text": "বেশিরভাগ নতুন শিক্ষার্থীর জন্য প্রথমে প্যাসেজের হেডিং দেখে তারপর প্রশ্ন পড়ে Scanning করা অনেক দ্রুত ও কার্যকর।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In 2018, the city launched a solar energy project for 50,000 homes.",
+        "bn": "২০১৮ সালে শহরটি ৫০,০০০ বাড়ির জন্য একটি সৌরবিদ্যুৎ প্রকল্প চালু করে।"
+      },
+      {
+        "en": "Skimming tells you the main topic, while scanning locates exact details.",
+        "bn": "স্কিমিং মূল বিষয় জানায়, আর স্ক্যানিং নির্দিষ্ট তথ্য খুঁজে বের করে।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "প্যাসেজের ভেতর থেকে “২০১৮” সালটি দ্রুত খুঁজে বের করাকে কী বলে?",
+        "options": [
+          "Skimming",
+          "Scanning",
+          "Paraphrasing",
+          "Proofreading"
+        ],
+        "answer": 1,
+        "explain": "নির্দিষ্ট সংখ্যা, সাল বা নাম দ্রুত খোঁজার কৌশলকে Scanning বলে।"
+      },
+      {
+        "q": "রিডিং প্যাসেজে কোনো একটি শব্দের অর্থ না জানলে কী করা উচিত?",
+        "options": [
+          "পরীক্ষা থামিয়ে ভাবা",
+          "প্রশ্নটি ছেড়ে দেওয়া",
+          "আগের ও পরের লাইন থেকে অর্থ অনুমান করা",
+          "সবসময় প্রথম শব্দটি উত্তর দেওয়া"
+        ],
+        "answer": 2,
+        "explain": "Context বা আশেপাশের বাক্য দেখে অর্থ বুঝে নেওয়া সময় বাঁচায়।"
+      }
+    ],
+    "task": "উপরের ইংরেজি উদাহরণটি পড়ে Scanning করে বের করুন: (১) প্রকল্পটি কত সালে শুরু হয়? (২) কতটি বাড়ির জন্য?"
+  },
+  {
+    "id": 5,
+    "level": "basic",
+    "levelLabel": "বেসিক",
+    "module": "Writing",
+    "duration": "২৫ মিনিট",
+    "title": "রাইটিং বেসিক: প্যারাগ্রাফের কাঠামো",
+    "summary": "আইইএলটিএস রাইটিং-এর প্রাণ হলো পরিষ্কার প্যারাগ্রাফ। PEEL পদ্ধতিতে একটি সুন্দর ও যৌক্তিক প্যারাগ্রাফ লেখার নিয়ম।",
+    "points": [
+      {
+        "heading": "ভালো প্যারাগ্রাফের ৪টি অংশ (PEEL)",
+        "text": "P = Point (মূল বক্তব্য বা Topic Sentence), E = Explain (ব্যাখ্যা করা), E = Example (একটি ছোট উদাহরণ), L = Link (মূল প্রশ্নের সাথে মিলিয়ে শেষ করা)।"
+      },
+      {
+        "heading": "একটি প্যারাগ্রাফে একটি মূল আইডিয়া",
+        "text": "একই প্যারাগ্রাফে ৫টি আলাদা বিষয় ঢুকিয়ে দিলে পরীক্ষক বিভ্রান্ত হন। একটি শক্তিশালী আইডিয়াকে সুন্দরভাবে ব্যাখ্যা করুন।"
+      },
+      {
+        "heading": "সাধারণ ভুল এড়ানো",
+        "text": "Writing-এ সংক্ষিপ্ত রূপ (don’t, can’t, won’t) না লিখে পূর্ণ রূপ (do not, cannot, will not) লেখা ফরমাল ও নিরাপদ।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Point: Regular reading improves a student’s vocabulary.",
+        "bn": "মূল বক্তব্য: নিয়মিত পড়া শিক্ষার্থীর শব্দভাণ্ডার বাড়ায়।"
+      },
+      {
+        "en": "Explain: This happens because learners see new words in real contexts.",
+        "bn": "ব্যাখ্যা: এর কারণ শিক্ষার্থীরা বাস্তব বাক্যে নতুন শব্দ দেখতে পায়।"
+      },
+      {
+        "en": "Example: For example, reading one short article a day builds steady progress.",
+        "bn": "উদাহরণ: যেমন প্রতিদিন একটি ছোট আর্টিকেল পড়লে ধীরে ধীরে উন্নতি হয়।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "IELTS Academic Writing-এ নিচের কোনটি লেখা বেশি উপযুক্ত?",
+        "options": [
+          "Kids can't learn without TV.",
+          "Children cannot learn effectively without guidance.",
+          "Don't waste your time.",
+          "It's gonna be hard."
+        ],
+        "answer": 1,
+        "explain": "Academic Writing-এ formal শব্দ (children, cannot) এবং পূর্ণ রূপ ব্যবহার করা উচিত।"
+      },
+      {
+        "q": "প্যারাগ্রাফের প্রথম বাক্যে সাধারণত কী থাকে?",
+        "options": [
+          "দীর্ঘ উদাহরণ",
+          "মূল বক্তব্য (Topic Sentence)",
+          "উপসংহার",
+          "নতুন একটি অপ্রাসঙ্গিক প্রশ্ন"
+        ],
+        "answer": 1,
+        "explain": "প্রথম বাক্যে প্যারাগ্রাফের মূল বিষয় বা Topic Sentence থাকে।"
+      }
+    ],
+    "task": "PEEL পদ্ধতি ব্যবহার করে “Learning English is important” বিষয়ের ওপর নিচের নোটবক্সে ৩–৪টি ইংরেজি বাক্যের একটি প্যারাগ্রাফ লিখুন।"
+  },
+  {
+    "id": 6,
+    "level": "basic",
+    "levelLabel": "বেসিক",
+    "module": "Speaking",
+    "duration": "২০ মিনিট",
+    "title": "স্পিকিং বেসিক: পরিচিতি ও আত্মবিশ্বাস",
+    "summary": "Speaking Part 1-এ পরিবার, কাজ, পড়াশোনা ও শখ নিয়ে প্রশ্নের উত্তর এক শব্দে না দিয়ে ২–৩টি সুন্দর বাক্যে বলার কৌশল।",
+    "points": [
+      {
+        "heading": "এক শব্দে উত্তর দেবেন না",
+        "text": "“Do you like reading?” প্রশ্নের উত্তরে শুধু “Yes” বললে নম্বর বাড়বে না। বরং উত্তর + কারণ + ছোট উদাহরণ দিন।"
+      },
+      {
+        "heading": "A + R + E সূত্র",
+        "text": "Answer (সরাসরি উত্তর), Reason (কেন?), Example (ছোট উদাহরণ/অনুভূতি)। এতে স্বাভাবিকভাবেই ২–৩টি পূর্ণ বাক্য হয়ে যায়।"
+      },
+      {
+        "heading": "উচ্চারণ মানে ব্রিটিশ অ্যাক্সেন্ট নয়",
+        "text": "আপনার নিজস্ব বাংলাদেশি অ্যাক্সেন্টে কথা বলা সম্পূর্ণ স্বাভাবিক। পরীক্ষক শুধু দেখেন আপনার কথা স্পষ্ট ও সহজে বোঝা যাচ্ছে কি না।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Q: Do you enjoy listening to music? — A: Yes, I really enjoy it because it helps me relax after a busy day. I usually listen to soft songs in the evening.",
+        "bn": "হ্যাঁ, আমার খুব ভালো লাগে কারণ ব্যস্ত দিনের পর এটি আমাকে শান্ত রাখে। আমি সাধারণত সন্ধ্যায় হালকা গান শুনি।"
+      },
+      {
+        "en": "I am currently working as a student, and I enjoy learning practical skills.",
+        "bn": "আমি বর্তমানে একজন শিক্ষার্থী এবং আমি ব্যবহারিক দক্ষতা শিখতে পছন্দ করি।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "“Where are you from?” প্রশ্নের সবচেয়ে ভালো Speaking উত্তর কোনটি?",
+        "options": [
+          "Bangladesh.",
+          "I live in Bangladesh. It is good.",
+          "I am from Dhaka, the capital city of Bangladesh. It is a lively place known for its rich food and warm people.",
+          "No comment."
+        ],
+        "answer": 2,
+        "explain": "সম্পূর্ণ বাক্য, একটু বিবরণ ও স্বাভাবিক ভাষা Speaking-এ ভালো স্কোর আনে।"
+      },
+      {
+        "q": "Speaking পরীক্ষায় ভালো স্কোরের জন্য ব্রিটিশ বা আমেরিকান অ্যাক্সেন্ট কি বাধ্যতামূলক?",
+        "options": [
+          "হ্যাঁ, বাধ্যতামূলক",
+          "না, স্পষ্ট ও বোধগম্য উচ্চারণই যথেষ্ট",
+          "শুধু Part 2-তে লাগে",
+          "শুধু Part 3-তে লাগে"
+        ],
+        "answer": 1,
+        "explain": "অ্যাক্সেন্ট নয়—স্পষ্ট উচ্চারণ (Clarity) ও স্বাভাবিক স্বরভঙ্গিই আসল।"
+      }
+    ],
+    "task": "আয়নার সামনে দাঁড়িয়ে নিচের ২টি প্রশ্নের উত্তর A+R+E সূত্রে জোরে বলুন: (১) What is your favorite food? (২) What do you do in your free time?"
+  },
+  {
+    "id": 7,
+    "level": "intermediate",
+    "levelLabel": "ইন্টারমিডিয়েট",
+    "module": "Listening",
+    "duration": "২৫ মিনিট",
+    "title": "লিসেনিং ইন্টারমিডিয়েট: Paraphrasing ও Map",
+    "summary": "প্রশ্নের একই শব্দ অডিওতে না শুনেও সমার্থক শব্দ ধরে উত্তর মেলানো এবং Map ও Multiple Choice প্রশ্ন সমাধানের নিয়ম।",
+    "points": [
+      {
+        "heading": "Paraphrasing চেনা",
+        "text": "প্রশ্নে যদি লেখা থাকে \"cheap\", অডিওতে বক্তা হয়তো বলবেন \"affordable\" বা \"inexpensive\"। একই অর্থের ভিন্ন শব্দ চেনাই মূল দক্ষতা।"
+      },
+      {
+        "heading": "Map প্রশ্নের দিকনির্দেশনা",
+        "text": "ম্যাপ শুরু হলে আগে আপনার শুরুর বিন্দু (\"You are here\" / Entrance) খুঁজে নিন এবং বাম-ডান, উত্তর-দক্ষিণ (go straight, turn left, opposite, next to) অনুসরণ করুন।"
+      },
+      {
+        "heading": "Multiple Choice-এ ফাঁদ (Trap)",
+        "text": "বক্তা প্রায়ই প্রথমে একটি অপশনের কথা বলে পরে \"but\" বা \"however\" বলে মত বদলান। পুরো বাক্য শেষ না হওয়া পর্যন্ত চূড়ান্ত দাগ দেবেন না।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Walk straight past the library, and the cafe is directly opposite the main gate.",
+        "bn": "লাইব্রেরি পার হয়ে সোজা হাঁটুন, মূল গেটের ঠিক বিপরীত পাশেই ক্যাফেটি।"
+      },
+      {
+        "en": "I thought of buying the red jacket, however I ended up choosing the blue one.",
+        "bn": "আমি লাল জ্যাকেটটি কেনার কথা ভেবেছিলাম, তবে শেষ পর্যন্ত নীলটি বেছে নিলাম।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "প্রশ্নে \"annual\" থাকলে অডিওতে কোন সমার্থক শব্দটি শুনতে পারেন?",
+        "options": [
+          "every day",
+          "every week",
+          "once a year",
+          "twice a month"
+        ],
+        "answer": 2,
+        "explain": "Annual অর্থ বার্ষিক বা বছরে একবার (once a year)।"
+      },
+      {
+        "q": "Multiple Choice প্রশ্নে “but / actually / however” শব্দের পর সাধারণত কী থাকে?",
+        "options": [
+          "অডিওর শেষ",
+          "সঠিক বা পরিবর্তিত উত্তর",
+          "অপ্রয়োজনীয় গল্প",
+          "প্রশ্ন নম্বর"
+        ],
+        "answer": 1,
+        "explain": "IELTS Listening-এ বক্তারা প্রায়ই but/actually/however বলে আগের তথ্য বাতিল করে আসল উত্তর দেন।"
+      }
+    ],
+    "task": "নিজের বাড়ি থেকে কাছের দোকান বা বাজার পর্যন্ত যাওয়ার রাস্তাটি ৩টি ইংরেজি দিকনির্দেশনামূলক বাক্যে (go straight, turn left/right, opposite) লিখুন।"
+  },
+  {
+    "id": 8,
+    "level": "intermediate",
+    "levelLabel": "ইন্টারমিডিয়েট",
+    "module": "Reading",
+    "duration": "৩০ মিনিট",
+    "title": "রিডিং ইন্টারমিডিয়েট: T/F/NG ও Matching Headings",
+    "summary": "আইইএলটিএস রিডিং-এর সবচেয়ে কঠিন ২টি প্রশ্ন-ধরন True/False/Not Given এবং Matching Headings লজিক দিয়ে সমাধান করা।",
+    "points": [
+      {
+        "heading": "TRUE / FALSE / NOT GIVEN পার্থক্য",
+        "text": "TRUE = প্রশ্নের তথ্য প্যাসেজের সাথে ১০০% মিলে। FALSE = প্যাসেজে স্পষ্টভাবে এর বিপরীত কথা লেখা আছে। NOT GIVEN = প্যাসেজে এই নির্দিষ্ট তথ্যটি বলাই হয়নি—নিজের সাধারণ জ্ঞান দিয়ে অনুমান করবেন না।"
+      },
+      {
+        "heading": "Yes/No/Not Given কখন আসে?",
+        "text": "যখন প্রশ্নে তথ্য (Fact) না হয়ে লেখকের মতামত (Writer’s opinion/claim) যাচাই করা হয়। লজিক একই।"
+      },
+      {
+        "heading": "Matching Headings কৌশল",
+        "text": "প্যারাগ্রাফের শুধু প্রথম বাক্য নয়, প্রথম ২টি ও শেষ ১টি বাক্য পড়ুন। কোনো একটি ছোট উদাহরণের সাথে মিলিয়ে হেডিং দেবেন না—পুরো প্যারাগ্রাফের মূল ভাব দেখুন।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Passage: Some students prefer studying online at night. | Statement: All students study online at night. → FALSE",
+        "bn": "প্যাসেজে আছে “কিছু শিক্ষার্থী”, আর প্রশ্নে “সব শিক্ষার্থী”—তাই এটি বিপরীত (FALSE)।"
+      },
+      {
+        "en": "Passage: Solar panels reduce electricity bills. | Statement: Solar panels are made in Germany. → NOT GIVEN",
+        "bn": "জার্মানিতে তৈরি কি না তা প্যাসেজে বলা হয়নি—তাই এটি NOT GIVEN।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Passage: \"The museum opens at 9 AM on weekdays.\" — Statement: \"The museum is open on Sundays.\" উত্তর কী?",
+        "options": [
+          "TRUE",
+          "FALSE",
+          "NOT GIVEN",
+          "বলা সম্ভব নয়"
+        ],
+        "answer": 2,
+        "explain": "প্যাসেজে শুধু weekdays (কর্মদিবস)-এর কথা বলা হয়েছে; রবিবার খোলা নাকি বন্ধ তা উল্লেখ নেই, তাই NOT GIVEN।"
+      },
+      {
+        "q": "Passage: \"Only a few people attended the meeting.\" — Statement: \"Most people attended the meeting.\" উত্তর কী?",
+        "options": [
+          "TRUE",
+          "FALSE",
+          "NOT GIVEN",
+          "কোনটিই নয়"
+        ],
+        "answer": 1,
+        "explain": "“মাত্র কয়েকজন” এবং “বেশিরভাগ” সরাসরি পরস্পরের বিপরীত, তাই এটি FALSE।"
+      }
+    ],
+    "task": "উপরের দুটি নিয়মের পার্থক্য নিজের ভাষায় এক লাইনে নোটবক্সে লিখুন: কখন FALSE হবে আর কখন NOT GIVEN?"
+  },
+  {
+    "id": 9,
+    "level": "intermediate",
+    "levelLabel": "ইন্টারমিডিয়েট",
+    "module": "Writing",
+    "duration": "৩০ মিনিট",
+    "title": "রাইটিং টাস্ক ১ (Academic বা General)",
+    "summary": "কমপক্ষে ১৫০ শব্দে ২০ মিনিটের মধ্যে Academic গ্রাফ/চার্ট রিপোর্ট অথবা General চিঠি লেখার পরিষ্কার ফরম্যাট।",
+    "points": [
+      {
+        "heading": "Academic Task 1-এর ৪ প্যারাগ্রাফ ফরম্যাট",
+        "text": "১) Introduction (প্রশ্নটি নিজের ভাষায় লিখুন), ২) Overview (সবচেয়ে বড় ট্রেন্ড/পরিবর্তন—কোনো সংখ্যা নয়, এটিই সবচেয়ে গুরুত্বপূর্ণ!), ৩) Body 1 (প্রধান সংখ্যাগুলোর তুলনা), ৪) Body 2 (বাকি তথ্য)।"
+      },
+      {
+        "heading": "General Task 1 (Letter Writing)",
+        "text": "Formal (অফিসিয়াল—Dear Sir/Madam ... Yours faithfully), Semi-formal (চেনা অফিস/বাড়িওয়ালা—Dear Mr. Karim ... Yours sincerely), Informal (বন্ধু/পরিবার—Dear Rahim ... Best wishes)।"
+      },
+      {
+        "heading": "জরুরি সতর্কতা",
+        "text": "Academic Task 1-এ কখনোই নিজের মতামত (“I think”) দেবেন না—যা চার্টে আছে শুধু তাই বর্ণনা করুন।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Overall, it is clear that internet usage rose sharply between 2015 and 2025.",
+        "bn": "সামগ্রিকভাবে স্পষ্ট যে ২০১৫ থেকে ২০২৫ সালের মধ্যে ইন্টারনেট ব্যবহার দ্রুত বেড়েছে।"
+      },
+      {
+        "en": "I am writing to express my dissatisfaction with the service I received last Tuesday.",
+        "bn": "গত মঙ্গলবার আমি যে সেবা পেয়েছি তাতে আমার অসন্তুষ্টি প্রকাশ করার জন্য আমি লিখছি।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Academic Writing Task 1-এ কমপক্ষে কত শব্দ লিখতে হয়?",
+        "options": [
+          "১০০ শব্দ",
+          "১৫০ শব্দ",
+          "২০০ শব্দ",
+          "২৫০ শব্দ"
+        ],
+        "answer": 1,
+        "explain": "Task 1-এ ন্যূনতম ১৫০ শব্দ (প্রস্তাবিত সময় ২০ মিনিট) এবং Task 2-তে ২৫০ শব্দ।"
+      },
+      {
+        "q": "Academic Task 1-এ ভালো স্কোরের জন্য কোন প্যারাগ্রাফটি সবচেয়ে গুরুত্বপূর্ণ?",
+        "options": [
+          "নিজের মতামত",
+          "Overview (মূল ট্রেন্ড)",
+          "Conclusion (উপসংহার)",
+          "উদাহরণের তালিকা"
+        ],
+        "answer": 1,
+        "explain": "স্পষ্ট Overview ছাড়া ব্যান্ড ৬+ পাওয়া খুবই কঠিন।"
+      }
+    ],
+    "task": "Academic হলে “increase” ও “decrease”-এর ২টি করে সমার্থক ইংরেজি শব্দ লিখুন। General হলে একজন বন্ধুকে দাওয়াত দেওয়ার জন্য ৩ লাইনের শুরু (Opening) লিখুন।"
+  },
+  {
+    "id": 10,
+    "level": "intermediate",
+    "levelLabel": "ইন্টারমিডিয়েট",
+    "module": "Writing",
+    "duration": "৩০ মিনিট",
+    "title": "রাইটিং টাস্ক ২: Essay কাঠামো ও আইডিয়া",
+    "summary": "IELTS-এ রাইটিং নম্বরের দুই-তৃতীয়াংশই আসে Task 2 (২৫০+ শব্দ, ৪০ মিনিট) থেকে। যেকোনো Essay লেখার সহজ ব্লুপ্রিন্ট।",
+    "points": [
+      {
+        "heading": "Task 2-এর ৪ প্যারাগ্রাফ কাঠামো",
+        "text": "১) Introduction (প্রশ্নের প্যারাফ্রেজ + নিজের অবস্থান/Thesis), ২) Body 1 (১ম মূল যুক্তি + উদাহরণ), ৩) Body 2 (২য় মূল যুক্তি + উদাহরণ), ৪) Conclusion (নতুন আইডিয়া নয়—মূল বক্তব্যের সারসংক্ষেপ)।"
+      },
+      {
+        "heading": "প্রথম ৫ মিনিট প্ল্যানিং",
+        "text": "প্রশ্ন দেখেই লেখা শুরু করবেন না। প্রথম ৫ মিনিটে ঠিক করুন: প্রশ্ন কী জানতে চেয়েছে (Opinion? Both views? Problem-Solution?) এবং ২টি সহজ যুক্তি কী।"
+      },
+      {
+        "heading": "কার্যকর Linking Words",
+        "text": "যুক্তি যোগ করতে: Firstly, Furthermore, In addition। বৈপরীত্য দেখাতে: However, On the other hand। উদাহরণে: For instance, For example। উপসংহারে: In conclusion, To summarize।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "In my opinion, technology has made education more accessible for everyone.",
+        "bn": "আমার মতে, প্রযুক্তি শিক্ষাকে সবার জন্য আরও সহজলভ্য করেছে।"
+      },
+      {
+        "en": "On the other hand, excessive screen time can negatively affect concentration.",
+        "bn": "অন্যদিকে, অতিরিক্ত স্ক্রিন টাইম মনোযোগে নেতিবাচক প্রভাব ফেলতে পারে।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Task 2 Essay লেখার জন্য আদর্শ সময় কত মিনিট?",
+        "options": [
+          "২০ মিনিট",
+          "৩০ মিনিট",
+          "৪০ মিনিট",
+          "৬০ মিনিট"
+        ],
+        "answer": 2,
+        "explain": "Task 2-তে নম্বরের গুরুত্ব বেশি, তাই ৬০ মিনিটের মধ্যে প্রায় ৪০ মিনিট এখানে রাখা উচিত।"
+      },
+      {
+        "q": "Conclusion প্যারাগ্রাফে নিচের কোন কাজটি করা উচিত নয়?",
+        "options": [
+          "মূল মতামত আবার পরিষ্কার করা",
+          "একটি সম্পূর্ণ নতুন যুক্তি যোগ করা",
+          "সংক্ষিপ্ত সারসংক্ষেপ লেখা",
+          "মূল পয়েন্টগুলো সংযুক্ত করা"
+        ],
+        "answer": 1,
+        "explain": "Conclusion-এ কখনো নতুন কোনো আইডিয়া বা যুক্তি আনা উচিত নয়।"
+      }
+    ],
+    "task": "টপিক: “Some people think working from home is better than working in an office. Do you agree or disagree?” — শুধু Introduction প্যারাগ্রাফটি (২–৩ বাক্য) নোটবক্সে লিখুন।"
+  },
+  {
+    "id": 11,
+    "level": "intermediate",
+    "levelLabel": "ইন্টারমিডিয়েট",
+    "module": "Speaking",
+    "duration": "২৫ মিনিট",
+    "title": "স্পিকিং ইন্টারমিডিয়েট: Part 2 (Cue Card)",
+    "summary": "১ মিনিটে ছোট নোট তৈরি করে না থেমে ২ মিনিট ধরে একটি সুন্দর গল্প বা অভিজ্ঞতা বলার কার্যকর পদ্ধতি।",
+    "points": [
+      {
+        "heading": "১ মিনিটে পুরো বাক্য লিখবেন না",
+        "text": "কাগজে শুধু Keyword লিখুন—কে, কোথায়, কখন, কী ঘটেছিল এবং আপনার অনুভূতি। পুরো বাক্য লিখতে গেলে সময় ফুরিয়ে যাবে।"
+      },
+      {
+        "heading": "২ মিনিট পূর্ণ করার কৌশল",
+        "text": "প্রশ্নের ৪টি বুলেট পয়েন্টে কথা বলুন (প্রায় ১৫–২০ সেকেন্ড করে), এরপর শেষে নিজের অনুভূতি ও ভবিষ্যৎ ইচ্ছা যোগ করুন।"
+      },
+      {
+        "heading": "Tense-এর প্রতি খেয়াল রাখুন",
+        "text": "বেশিরভাগ Cue Card অতীতের অভিজ্ঞতা নিয়ে (Describe a time when...), তাই Past Simple Tense সঠিকভাবে ব্যবহার করুন।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "I would like to talk about a memorable trip I took last winter with my family.",
+        "bn": "আমি গত শীতে পরিবারের সাথে করা একটি স্মরণীয় ভ্রমণ সম্পর্কে বলতে চাই।"
+      },
+      {
+        "en": "What made it truly special was the peaceful atmosphere and the warm hospitality of the local people.",
+        "bn": "এটিকে সত্যিই বিশেষ করে তুলেছিল সেখানকার শান্ত পরিবেশ এবং স্থানীয় মানুষের আন্তরিক আতিথেয়তা।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Speaking Part 2-তে প্রস্তুতির জন্য কত সময় দেওয়া হয়?",
+        "options": [
+          "৩০ সেকেন্ড",
+          "১ মিনিট",
+          "২ মিনিট",
+          "৩ মিনিট"
+        ],
+        "answer": 1,
+        "explain": "Cue Card-এর জন্য ১ মিনিট প্রস্তুতি ও কাগজ-কলম দেওয়া হয় এবং ১–২ মিনিট কথা বলতে হয়।"
+      },
+      {
+        "q": "১ মিনিট প্রস্তুতির সময় সবচেয়ে ভালো কৌশল কোনটি?",
+        "options": [
+          "পুরো বক্তৃতা লেখা",
+          "শুধু ছোট Keywords লেখা",
+          "চুপ করে মুখস্থ করা",
+          "পরীক্ষকের সাথে গল্প করা"
+        ],
+        "answer": 1,
+        "explain": "ছোট Keyword লিখলে কথা বলার সময় সহজেই পয়েন্ট মনে পড়ে।"
+      }
+    ],
+    "task": "টপিক: “Describe a helpful person you know.” — ১ মিনিটে ৫টি Keyword লিখুন এবং ঘড়ি ধরে ৯০ সেকেন্ড ইংরেজিতে বলার চেষ্টা করুন।"
+  },
+  {
+    "id": 12,
+    "level": "intermediate",
+    "levelLabel": "ইন্টারমিডিয়েট",
+    "module": "ভোকাবুলারি",
+    "duration": "২৫ মিনিট",
+    "title": "টপিকভিত্তিক ভোকাবুলারি ও কোলোকেশন",
+    "summary": "কঠিন ও অপ্রাকৃতিক শব্দ মুখস্থ না করে, আইইএলটিএস-এর জনপ্রিয় টপিকে স্বাভাবিক শব্দজোড় (Collocations) ব্যবহার শেখা।",
+    "points": [
+      {
+        "heading": "Collocation কী?",
+        "text": "যে শব্দগুলো ইংরেজিতে একসাথে বসে—যেমন \"heavy rain\" (big rain নয়), \"make a decision\" (do a decision নয়), \"solve a problem\"।"
+      },
+      {
+        "heading": "৫টি সবচেয়ে জনপ্রিয় IELTS টপিক",
+        "text": "শিক্ষা (Education), প্রযুক্তি (Technology), পরিবেশ (Environment), স্বাস্থ্য (Health), এবং কর্মজীবন/সমাজ (Work & Society)।"
+      },
+      {
+        "heading": "অজানা কঠিন শব্দ ব্যবহারের ঝুঁকি",
+        "text": "যে শব্দের সঠিক ব্যবহার আপনি জানেন না, তা Writing বা Speaking-এ লিখলে উল্টো নম্বর কাটা যায়। সহজ কিন্তু সঠিক শব্দ বেশি কার্যকর।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Environment: Renewable energy helps reduce carbon emissions and combat climate change.",
+        "bn": "পরিবেশ: নবায়নযোগ্য শক্তি কার্বন নিঃসরণ কমাতে এবং জলবায়ু পরিবর্তন মোকাবিলায় সাহায্য করে।"
+      },
+      {
+        "en": "Education: Quality education creates equal opportunities for young people.",
+        "bn": "শিক্ষা: মানসম্মত শিক্ষা তরুণদের জন্য সমান সুযোগ সৃষ্টি করে।"
+      },
+      {
+        "en": "Health: A balanced diet and regular exercise boost mental well-being.",
+        "bn": "স্বাস্থ্য: সুষম খাদ্য ও নিয়মিত ব্যায়াম মানসিক সুস্থতা বাড়ায়।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "কোন ইংরেজি শব্দজোড়টি (Collocation) সবচেয়ে প্রাকৃতিক ও সঠিক?",
+        "options": [
+          "do a decision",
+          "make a decision",
+          "build a decision",
+          "say a decision"
+        ],
+        "answer": 1,
+        "explain": "ইংরেজিতে “সিদ্ধান্ত নেওয়া” বোঝাতে স্বাভাবিক collocation হলো “make a decision”।"
+      },
+      {
+        "q": "“পরিবেশ” টপিকে কোনটি সঠিক collocation?",
+        "options": [
+          "climate change",
+          "weather exchange",
+          "sky shifting",
+          "air turning"
+        ],
+        "answer": 0,
+        "explain": "জলবায়ু পরিবর্তনের সঠিক ইংরেজি collocation হলো “climate change”।"
+      }
+    ],
+    "task": "উপরের উদাহরণ থেকে ৩টি নতুন Collocation বেছে নিয়ে নিজের মতো করে ৩টি নতুন বাক্য তৈরি করুন।"
+  },
+  {
+    "id": 13,
+    "level": "advanced",
+    "levelLabel": "অ্যাডভান্সড",
+    "module": "Listening",
+    "duration": "৩০ মিনিট",
+    "title": "লিসেনিং অ্যাডভান্সড: লেকচার ও Distractor",
+    "summary": "Part 3 (একাডেমিক আলোচনা) ও Part 4 (একক লেকচার)-এর দ্রুত গতি সামলানো এবং ফাঁদ (Distractor) এড়িয়ে সঠিক উত্তর ধরা।",
+    "points": [
+      {
+        "heading": "Part 3-এ বক্তাদের কণ্ঠ আলাদা করুন",
+        "text": "এখানে ২–৩ জন (ছাত্র ও শিক্ষক) কথা বলেন। প্রশ্নের নামগুলো দেখে বুঝে নিন কার মতামত জানতে চাওয়া হয়েছে।"
+      },
+      {
+        "heading": "Part 4-এ কোনো মাঝের বিরতি নেই",
+        "text": "Part 4 একটানা চলে। তাই শুরুতে সব শূন্যস্থানের আগে ও পরের শব্দ (Signpost words যেমন: Firstly, Moving on to, Another key factor) দ্রুত দাগিয়ে নিন।"
+      },
+      {
+        "heading": "একটি প্রশ্ন মিস হলে সামনে এগিয়ে যান",
+        "text": "পিছনের একটি উত্তরের কথা ভাবতে গিয়ে পরের ৩টি প্রশ্ন মিস করবেন না—সবসময় অডিওর সাথে সমান তালে চলুন।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Moving on to the second factor, researchers noticed a significant rise in urban temperatures.",
+        "bn": "দ্বিতীয় কারণে এগিয়ে গেলে, গবেষকরা শহরের তাপমাত্রায় উল্লেখযোগ্য বৃদ্ধি লক্ষ্য করেছেন।"
+      },
+      {
+        "en": "Although I initially agreed with the proposal, I now see a major drawback in the budget.",
+        "bn": "যদিও আমি শুরুতে প্রস্তাবটিতে একমত ছিলাম, এখন বাজেটে একটি বড় দুর্বলতা দেখতে পাচ্ছি।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Listening চলাকালীন কোনো একটি প্রশ্নের উত্তর মিস করলে কী করবেন?",
+        "options": [
+          "থেমে মনে করার চেষ্টা করব",
+          "তাৎক্ষণিকভাবে পরের প্রশ্নে মনোযোগ দেব",
+          "খাতা বন্ধ করে রাখব",
+          "আন্দাজে ৩টি ঘর পূরণ করব"
+        ],
+        "answer": 1,
+        "explain": "অডিও থামবে না; তাই একটি মিস হলেও সাথে সাথে পরের প্রশ্নে মনোযোগ দিতে হবে।"
+      },
+      {
+        "q": "Listening Part 4-এ কোন ধরনের অডিও শোনানো হয়?",
+        "options": [
+          "দোকানে কেনাকাটা",
+          "হোটেল বুকিং",
+          "একজন বক্তার একাডেমিক লেকচার",
+          "দুই বন্ধুর ফোনালাপ"
+        ],
+        "answer": 2,
+        "explain": "Part 4 হলো সাধারণত একটি বিশ্ববিদ্যালয় বা একাডেমিক বিষয়ের ওপর একক বক্তৃতা (Monologue)।"
+      }
+    ],
+    "task": "আজ যেকোনো একটি ৫ মিনিটের ইংরেজি পডকাস্ট বা TED-Ed ভিডিও সাবটাইটেল ছাড়া শুনে তার মূল ৩টি পয়েন্ট লিখুন।"
+  },
+  {
+    "id": 14,
+    "level": "advanced",
+    "levelLabel": "অ্যাডভান্সড",
+    "module": "Reading",
+    "duration": "৩০ মিনিট",
+    "title": "রিডিং অ্যাডভান্সড: টাইম ম্যানেজমেন্ট ও নির্ভুলতা",
+    "summary": "৬০ মিনিটে ৪০টি প্রশ্ন শেষ করার ১৫–২০–২৫ মিনিটের কৌশল এবং Summary Completion ও Matching Information সমাধান।",
+    "points": [
+      {
+        "heading": "১৫–২০–২৫ মিনিট নিয়ম",
+        "text": "Passage 1 সবচেয়ে সহজ—এটি ১৫ মিনিটে শেষ করুন। Passage 2-তে ২০ মিনিট এবং সবচেয়ে কঠিন Passage 3-তে ২৫ মিনিট রাখুন।"
+      },
+      {
+        "heading": "Summary Completion কৌশল",
+        "text": "শূন্যস্থানের আগে-পরে দেখে বুঝে নিন সেখানে Noun, Verb নাকি Adjective বসবে। প্যাসেজ থেকে নেওয়া শব্দ হলে তার রূপ পরিবর্তন করবেন না।"
+      },
+      {
+        "heading": "কোনো ঘর খালি রাখবেন না",
+        "text": "IELTS-এ কোনো নেগেটিভ মার্কিং নেই। শেষ ১ মিনিটে যদি কোনো প্রশ্ন বাকি থাকে, যৌক্তিক অনুমান করে পূরণ করে আসুন।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "If the blank comes after \"the\", you usually need a noun or noun phrase.",
+        "bn": "শূন্যস্থানটি যদি \"the\"-এর পরে থাকে, তবে সাধারণত সেখানে Noun বা Noun phrase বসে।"
+      },
+      {
+        "en": "Passage 1: 15 min | Passage 2: 20 min | Passage 3: 25 min.",
+        "bn": "প্যাসেজ ১: ১৫ মিনিট | প্যাসেজ ২: ২০ মিনিট | প্যাসেজ ৩: ২৫ মিনিট।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "IELTS Reading-এ ভুল উত্তরের জন্য কি কোনো নম্বর কাটা যায় (Negative marking)?",
+        "options": [
+          "হ্যাঁ, -০.২৫ কাটা যায়",
+          "হ্যাঁ, -০.৫ কাটা যায়",
+          "না, কোনো নম্বর কাটা যায় না",
+          "শুধু Part 3-তে কাটা যায়"
+        ],
+        "answer": 2,
+        "explain": "IELTS-এ নেগেটিভ মার্কিং নেই, তাই সব প্রশ্ন উত্তর দিয়ে আসা উচিত।"
+      },
+      {
+        "q": "৪০টি প্রশ্নে সাধারণত কতটি সঠিক হলে Academic Reading-এ ব্যান্ড ৭.০ পাওয়া যায়?",
+        "options": [
+          "২০টি",
+          "২৫টি",
+          "প্রায় ৩০টি",
+          "৪০টি"
+        ],
+        "answer": 2,
+        "explain": "Academic Reading-এ ৪০টির মধ্যে সাধারণত প্রায় ৩০টি সঠিক হলে ব্যান্ড ৭.০ আসে।"
+      }
+    ],
+    "task": "নিজের জন্য একটি টাইম-টার্গেট চেকলিস্ট তৈরি করুন এবং আজ একটি প্যাসেজ ১৫–২০ মিনিটের টাইমার দিয়ে অনুশীলন করুন।"
+  },
+  {
+    "id": 15,
+    "level": "advanced",
+    "levelLabel": "অ্যাডভান্সড",
+    "module": "Writing",
+    "duration": "৩০ মিনিট",
+    "title": "রাইটিং অ্যাডভান্সড: ব্যান্ড ৭+ মানদণ্ড",
+    "summary": "পরীক্ষক ঠিক কোন ৪টি বিষয়ের ওপর নম্বর দেন এবং কীভাবে শেষ ৫ মিনিটে নিজের লেখা যাচাই করে ব্যান্ড বাড়াবেন।",
+    "points": [
+      {
+        "heading": "৪টি মূল্যায়ন মানদণ্ড (প্রত্যেকটি ২৫%)",
+        "text": "১) Task Achievement/Response (প্রশ্নের সব অংশের উত্তর), ২) Coherence & Cohesion (যুক্তির প্রবাহ), ৩) Lexical Resource (সঠিক ও বৈচিত্র্যময় শব্দ), ৪) Grammatical Range & Accuracy।"
+      },
+      {
+        "heading": "সাধারণ শব্দ এড়িয়ে নির্দিষ্ট শব্দ ব্যবহার",
+        "text": "“very good” → effective/beneficial, “very big” → significant/substantial, “a lot of” → numerous/a wide range of।"
+      },
+      {
+        "heading": "শেষ ৩–৫ মিনিট Proofreading",
+        "text": "নিজের লেখায় ৩টি জিনিস খুঁজুন: (ক) Subject-Verb agreement, (খ) বানান ভুল, (গ) শব্দ সংখ্যা (Task 1: ১৫০+, Task 2: ২৫০+)।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Basic: A lot of people think the problem is very big.",
+        "bn": "সাধারণ: অনেক মানুষ মনে করে সমস্যাটি অনেক বড়।"
+      },
+      {
+        "en": "Band 7+: Numerous individuals believe that this issue poses a significant challenge.",
+        "bn": "ব্যান্ড ৭+: বহু মানুষ মনে করেন যে এই বিষয়টি একটি উল্লেখযোগ্য চ্যালেঞ্জ তৈরি করছে।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "IELTS Writing মূল্যায়নে নিচের কোনটি ৪টি মানদণ্ডের একটি নয়?",
+        "options": [
+          "Task Response",
+          "Coherence and Cohesion",
+          "Handwriting Speed",
+          "Grammatical Range and Accuracy"
+        ],
+        "answer": 2,
+        "explain": "হাতের লেখার গতি নয়—বরং শুধু স্পষ্ট ও পাঠযোগ্য লেখা থাকলেই হয়।"
+      },
+      {
+        "q": "“very big problem” কথাটি আরও একাডেমিকভাবে কীভাবে লিখবেন?",
+        "options": [
+          "super huge problem",
+          "a significant challenge",
+          "extra large issue",
+          "so much problem"
+        ],
+        "answer": 1,
+        "explain": "“a significant challenge” বেশি প্রাকৃতিক ও একাডেমিক মানের।"
+      }
+    ],
+    "task": "নিচের সাধারণ বাক্যটিকে আরও উন্নত (Band 7+ স্টাইলে) করে নোটবক্সে লিখুন: “Good education helps people get good jobs.”"
+  },
+  {
+    "id": 16,
+    "level": "advanced",
+    "levelLabel": "অ্যাডভান্সড",
+    "module": "Speaking",
+    "duration": "২৫ মিনিট",
+    "title": "স্পিকিং অ্যাডভান্সড: Part 3 (বিশ্লেষণাত্মক উত্তর)",
+    "summary": "সমাজ, ভবিষ্যৎ ও তুলনামূলক প্রশ্নে গভীর ও যুক্তিসহ উত্তর দেওয়ার কৌশল—যাতে আপনি স্বাভাবিকভাবেই ব্যান্ড ৭+ পান।",
+    "points": [
+      {
+        "heading": "Part 3 মানে নিজের নয়, সমাজের কথা বলা",
+        "text": "Part 1 ও 2 ব্যক্তিগত অভিজ্ঞতা নিয়ে, কিন্তু Part 3 সাধারণভাবে সমাজ, মানুষ বা দেশের প্রেক্ষাপট নিয়ে প্রশ্ন করে।"
+      },
+      {
+        "heading": "উত্তর বড় করার সূত্র (PEEL in Speaking)",
+        "text": "সরাসরি উত্তর → কেন এমন হয় → একটি সামাজিক উদাহরণ → অথবা ভিন্ন দৃষ্টিভঙ্গি (“On the other hand...”)।"
+      },
+      {
+        "heading": "ভাবার জন্য স্বাভাবিক Filler ব্যবহার",
+        "text": "হঠাৎ প্রশ্ন কঠিন লাগলে “Um... Uh...” না বলে বলুন: “That is an interesting question; let me think about it for a moment.”"
+      }
+    ],
+    "examples": [
+      {
+        "en": "That is a thought-provoking question. In my view, technology improves efficiency, although it also reduces face-to-face interaction.",
+        "bn": "এটি একটি ভাবনার মতো প্রশ্ন। আমার মতে প্রযুক্তি কর্মদক্ষতা বাড়ায়, যদিও এটি সামনাসামনি যোগাযোগ কমিয়ে দেয়।"
+      },
+      {
+        "en": "Compared to the past, young people today have far greater access to global information.",
+        "bn": "অতীতের তুলনায় আজকের তরুণদের বিশ্বব্যাপী তথ্যে অনেক বেশি প্রবেশাধিকার রয়েছে।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Speaking Part 3-এ প্রশ্নটি কঠিন হলে সময় নেওয়ার সবচেয়ে স্বাভাবিক উপায় কী?",
+        "options": [
+          "চুপ করে থাকা",
+          "বাংলায় জিজ্ঞেস করা",
+          "“That is an interesting question; I think...” দিয়ে শুরু করা",
+          "পরের প্রশ্ন চাইতে বলা"
+        ],
+        "answer": 2,
+        "explain": "প্রাকৃতিক ভাবার বাক্য ব্যবহার করলে সাবলীলতা (Fluency) নষ্ট হয় না।"
+      },
+      {
+        "q": "Part 1 ও Part 3-এর মূল পার্থক্য কী?",
+        "options": [
+          "Part 3-তে শুধু হ্যাঁ/না বলতে হয়",
+          "Part 3 আরও সাধারণ ও বিশ্লেষণাত্মক (সমাজ/ভবিষ্যৎ ভিত্তিক)",
+          "Part 3-তে কোনো প্রশ্ন নেই",
+          "Part 3 শুধু নিজের পরিবার নিয়ে"
+        ],
+        "answer": 1,
+        "explain": "Part 3 হলো গভীর আলোচনা, যেখানে যুক্তি, তুলনা ও মতামত দিতে হয়।"
+      }
+    ],
+    "task": "প্রশ্ন: “How will technology change the way people learn in the future?” — জোরে ৪০–৫০ সেকেন্ডের একটি বিশ্লেষণাত্মক উত্তর দিন।"
+  },
+  {
+    "id": 17,
+    "level": "advanced",
+    "levelLabel": "অ্যাডভান্সড",
+    "module": "Mock Test",
+    "duration": "২ ঘণ্টা ৪৫ মিনিট",
+    "title": "পূর্ণাঙ্গ মক টেস্ট (সিমুলেশন)",
+    "summary": "আসল পরীক্ষার পরিবেশে একটানা Listening, Reading, Writing এবং Speaking দিয়ে নিজের বর্তমান অবস্থান যাচাই করা।",
+    "points": [
+      {
+        "heading": "পরীক্ষার ক্রম ও বিরতিহীন অনুশীলন",
+        "text": "কোনো ফোন, ডিকশনারি বা বিরতি ছাড়া পরপর Listening (৩০ মিনিট), Reading (৬০ মিনিট) এবং Writing (৬০ মিনিট) দিন।"
+      },
+      {
+        "heading": "আসল পরীক্ষার মতো পরিবেশ তৈরি",
+        "text": "শান্ত ঘর বেছে নিন, ডেস্ক পরিষ্কার রাখুন, এবং ঘড়ির দিকে তাকিয়ে সময় ধরে শেষ করুন।"
+      },
+      {
+        "heading": "Speaking নিজেকে রেকর্ড করে শুনুন",
+        "text": "মোবাইলে ভয়েস রেকর্ড করে Part 1, 2 ও 3 বলুন। পরে নিজে শুনে দেখুন কোথায় বেশি থেমেছেন বা একই শব্দ বারবার বলেছেন।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Official IELTS test order: Listening → Reading → Writing (and Speaking separately or same day).",
+        "bn": "আসল পরীক্ষার ক্রম: লিসেনিং → রিডিং → রাইটিং (এবং স্পিকিং আলাদা বা একই দিনে)।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "মক টেস্ট দেওয়ার সময় সবচেয়ে গুরুত্বপূর্ণ নিয়ম কোনটি?",
+        "options": [
+          "মাঝে মাঝে ডিকশনারি দেখা",
+          "ঘড়ি ধরে কোনো বিরতি ছাড়া পরীক্ষা দেওয়া",
+          "কঠিন হলে অডিও থামানো",
+          "সবসময় শুধু সহজ প্রশ্ন করা"
+        ],
+        "answer": 1,
+        "explain": "সময় ও মানসিক চাপ সামলানোর অভ্যাস গড়ার জন্যই বিরতিহীন মক টেস্ট জরুরি।"
+      }
+    ],
+    "task": "আপনার প্রথম পূর্ণাঙ্গ মক টেস্টের স্কোর এখানে লিখে রাখুন—Listening: ?/40, Reading: ?/40, এবং তারিখ।"
+  },
+  {
+    "id": 18,
+    "level": "advanced",
+    "levelLabel": "অ্যাডভান্সড",
+    "module": "ফাইনাল প্রস্তুতি",
+    "duration": "৩০ মিনিট",
+    "title": "ভুল বিশ্লেষণ ও ফাইনাল পরীক্ষার প্রস্তুতি",
+    "summary": "মক টেস্টে কোথায় নম্বর কাটা যাচ্ছে তা বের করে দুর্বল জায়গায় শেষ ঝালাই ও পরীক্ষার দিনের প্রয়োজনীয় প্রস্তুতি।",
+    "points": [
+      {
+        "heading": "Error Log (ভুলের খাতা) তৈরি করুন",
+        "text": "কোন ধরনের প্রশ্নে বারবার ভুল হচ্ছে—T/F/NG? Spelling? নাকি সময় শেষ হয়ে যাওয়া? শুধু সেগুলোতেই শেষ সপ্তাহে সময় দিন।"
+      },
+      {
+        "heading": "পরীক্ষার আগের রাতের প্রস্তুতি",
+        "text": "নতুন কিছু মুখস্থ করতে যাবেন না। অন্তত ৭–৮ ঘণ্টা ভালো ঘুম দিন—Listening ও Reading-এ মনোযোগ ধরে রাখার জন্য ঘুম অপরিহার্য।"
+      },
+      {
+        "heading": "পরীক্ষার দিনের চেকলিস্ট",
+        "text": "আপনার মূল পাসপোর্ট (রেজিস্ট্রেশনে যেটি ব্যবহার করেছেন), হালকা নাশতা, স্বচ্ছ পানির বোতল (লেবেল ছাড়া) নিয়ে সময়ের অন্তত ৪৫ মিনিট আগে কেন্দ্রে পৌঁছান।"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Reviewing your mistakes is the fastest way to jump from Band 6.0 to Band 7.0+.",
+        "bn": "নিজের ভুলগুলো বিশ্লেষণ করাই ব্যান্ড ৬.০ থেকে ৭.০+-এ ওঠার সবচেয়ে দ্রুত উপায়।"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "আইইএলটিএস পরীক্ষার আগের রাতে সবচেয়ে ভালো প্রস্তুতি কোনটি?",
+        "options": [
+          "সারা রাত জেগে নতুন শব্দ মুখস্থ করা",
+          "হালকা রিভিশন ও পর্যাপ্ত ঘুম",
+          "একটানা ৩টি মক টেস্ট দেওয়া",
+          "কিছুই না ভেবে দেরিতে ঘুমানো"
+        ],
+        "answer": 1,
+        "explain": "তাজা মস্তিষ্ক ও ভালো মনোযোগের জন্য পরীক্ষার আগের রাতে পর্যাপ্ত ঘুম সবচেয়ে জরুরি।"
+      }
+    ],
+    "task": "অভিনন্দন! আপনি ১৮টি ক্লাসের শেষ ধাপে এসে পৌঁছেছেন। নোটবক্সে লিখুন: আপনার সবচেয়ে শক্তিশালী মডিউল কোনটি এবং পরীক্ষার আগে কোন ১টি জায়গায় আপনি আরও কাজ করবেন?"
+  }
+]

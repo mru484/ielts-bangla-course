@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+:root { --background:#f8fafc; --foreground:#0f172a; }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 85% 8%,rgba(99,102,241,.055),transparent 24rem),#f8fafc;color:var(--foreground);font-family:"Noto Sans Bengali","Manrope",system-ui,sans-serif}
+button,input,textarea{font:inherit}
+button{cursor:pointer}button:disabled{cursor:not-allowed}
+.en{font-family:"Manrope","Noto Sans Bengali",sans-serif}
+.band-range{accent-color:#4f46e5}
+::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:999px}
